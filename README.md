@@ -1,8 +1,8 @@
 
+
 # :rocket: Carelink Web
 
 A simple web app that helps users keep track of their glucose levels and medical device information.
-
 
 
 
@@ -31,6 +31,7 @@ git clone https://github.com/Yirade/Carelink-Web
 ```
 ./run.sh
 ```
+- If `config.txt` is missing, the script will prompt you to create it.
 
 
 ## :handshake: Contributions
